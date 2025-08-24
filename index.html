@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom-Render Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#8b5cf6',
+                        dark: '#0f172a',
+                        light: '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-dark border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <div class="bg-gradient-to-r from-indigo-500 to-purple-600 w-8 h-8 rounded-lg"></div>
+                        <span class="ml-2 text-xl font-bold">Custom-Render</span>
+                    </div>
+                    <div class="hidden sm:ml-10 sm:flex sm:space-x-8">
+                        <a href="#home" class="border-transparent text-gray-300 hover:border-gray-300 hover:text-white px-1 pt-1 text-sm font-medium">Home</a>
+                        <a href="#templates" class="border-transparent text-gray-300 hover:border-gray-300 hover:text-white px-1 pt-1 text-sm font-medium">Templates</a>
+                        <a href="#portfolio" class="border-transparent text-gray-300 hover:border-gray-300 hover:text-white px-1 pt-1 text-sm font-medium">Portfolio</a>
+                        <a href="#pricing" class="border-transparent text-gray-300 hover:border-gray-300 hover:text-white px-1 pt-1 text-sm font-medium">Pricing</a>
+                    </div>
+                </div>
+                <div class="hidden sm:ml-6 sm:flex sm:items-center">
+                    <button class="bg-primary hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition duration-300 mr-4">
+                        <i class="fas fa-user mr-2"></i>Login
+                    </button>
+                    <button class="bg-gray-800 hover:bg-gray-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition duration-300">
+                        <i class="fas fa-shopping-cart mr-2"></i>Cart (0)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    Professional Videos. <span class="text-yellow-300">Human-Crafted.</span> Delivered Fast.
+                </h1>
+                <p class="text-xl text-gray-200 max-w-3xl mx-auto mb-10">
+                    Browse our animated templates, customize every scene, and get your professionally edited video within hours - not days.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <button class="bg-white text-dark hover:bg-gray-100 px-8 py-4 rounded-lg text-lg font-semibold transition duration-300 shadow-lg">
+                        Browse Templates
+                    </button>
+                    <button class="bg-transparent border-2 border-white text-white hover:bg-white/10 px-8 py-4 rounded-lg text-lg font-semibold transition duration-300">
+                        <i class="fas fa-play-circle mr-2"></i> Watch Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Choose Custom-Render?</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">We combine the speed of templates with the quality of human craftsmanship</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-gray-900 p-8 rounded-xl border border-gray-800 hover:border-primary transition duration-300">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-user-edit"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">100% Human Post-Production</h3>
+                    <p class="text-gray-400">Every video is manually crafted by professional editors for maximum quality and brand fidelity.</p>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-xl border border-gray-800 hover:border-primary transition duration-300">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Ultra-Fast Turnaround</h3>
+                    <p class="text-gray-400">Choose from 6h, 12h, or 24h delivery options. Get your video when you need it.</p>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-xl border border-gray-800 hover:border-primary transition duration-300">
+                    <div class="text-primary text-4xl mb-4">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Direct Chat with Editor</h3>
+                    <p class="text-gray-400">Communicate directly with your editor through our project dashboard for perfect results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Template Gallery -->
+    <section id="templates" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Popular Templates</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">Choose from our professionally designed animated templates</p>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-10">
+                <button class="bg-primary text-white px-6 py-2 rounded-full text-sm font-medium">All</button>
+                <button class="bg-gray-800 text-gray-300 hover:bg-gray-700 px-6 py-2 rounded-full text-sm font-medium">Corporate</button>
+                <button class="bg-gray-800 text-gray-300 hover:bg-gray-700 px-6 py-2 rounded-full text-sm font-medium">Social Media</button>
+                <button class="bg-gray-800 text-gray-300 hover:bg-gray-700 px-6 py-2 rounded-full text-sm font-medium">Explainer</button>
+                <button class="bg-gray-800 text-gray-300 hover:bg-gray-700 px-6 py-2 rounded-full text-sm font-medium">Promo</button>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Template Card 1 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-primary transition duration-300">
+                    <div class="relative">
+                        <div class="bg-gradient-to-br from-indigo-500 to-purple-600 h-48 flex items-center justify-center transition duration-300">
+                            <i class="fas fa-play-circle text-white text-5xl"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-yellow-500 text-dark px-3 py-1 rounded-full text-xs font-bold">NEW</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold">Corporate Intro</h3>
+                            <span class="text-primary font-bold">$49</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Professional corporate introduction with customizable text and branding.</p>
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="far fa-clock mr-1"></i> 30s
+                            </div>
+                            <button class="bg-primary hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition duration-300">
+                                Customize
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Template Card 2 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-primary transition duration-300">
+                    <div class="relative">
+                        <div class="bg-gradient-to-br from-blue-500 to-cyan-600 h-48 flex items-center justify-center transition duration-300">
+                            <i class="fas fa-play-circle text-white text-5xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold">Social Media Pack</h3>
+                            <span class="text-primary font-bold">$79</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">5 video templates perfect for Instagram, TikTok, and Twitter.</p>
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="far fa-clock mr-1"></i> 15-60s
+                            </div>
+                            <button class="bg-primary hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition duration-300">
+                                Customize
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Template Card 3 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-primary transition duration-300">
+                    <div class="relative">
+                        <div class="bg-gradient-to-br from-rose-500 to-pink-600 h-48 flex items-center justify-center transition duration-300">
+                            <i class="fas fa-play-circle text-white text-5xl"></i>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-green-500 text-dark px-3 py-1 rounded-full text-xs font-bold">POPULAR</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold">Product Showcase</h3>
+                            <span class="text-primary font-bold">$59</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Highlight your product with dynamic animations and transitions.</p>
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center text-sm text-gray-500">
+                                <i class="far fa-clock mr-1"></i> 45s
+                            </div>
+                            <button class="bg-primary hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition duration-300">
+                                Customize
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="border-2 border-primary text-primary hover:bg-primary/10 px-8 py-3 rounded-lg text-lg font-semibold transition duration-300">
+                    View All Templates
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="bg-gradient-to-r from-indigo-500 to-purple-600 w-8 h-8 rounded-lg"></div>
+                        <span class="ml-2 text-xl font-bold">Custom-Render</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">Professional video templates crafted by humans, delivered fast.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Templates</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Corporate</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Social Media</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Explainer Videos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Product Demos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Promotional</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Portfolio</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Pricing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Refund Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Licensing</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+                <p>&copy; 2023 Custom-Render Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
